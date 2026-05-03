@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Discovery Walk</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+
+body{
+margin:0;
+font-family:'Montserrat', sans-serif; /* BODY FONT */
+background:#111;
+color:white;
+text-align:center;
+font-size:20px;
+}
+
+/* HEADINGS (bubble) */
+h1, h2{
+font-family:'Fredoka', sans-serif;
+}
+
+body{
+
+
+font-size:25px; /* ⬅️ THIS makes everything bigger */
+}
+
+p{
+width:1200px;  /* wider text box */
+}
+
+
+.section{
+height:120vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+}
+
+.reveal-section{
+height:600vh;
+position:relative;
+}
+
+.image-wrapper{
+position:sticky;
+top:25vh;
+width:700px;
+max-width:90%;
+margin:auto;
+}
+
+.base-image{
+width:100%;
+display:block;
+}
+
+/* BLACK SILHOUETTE */
+.silhouette{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+pointer-events:none;
+opacity:1;
+}
+
+/* IMAGE COLOUR OVERLAY */
+.color-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+pointer-events:none;
+opacity:80;
+mix-blend-mode:multiply; /* try overlay / soft-light too */
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="section">
+<h1>Greenwich Discovery Walk</h1>
+<h2>Undiscovered Locations</h2>
+<p>Scroll to discover</p>
+</div>
+
+<!-- Reveal 1 -->
+<div class="reveal-section">
+<div class="image-wrapper">
+<img class="base-image" src="first.jpg">
+<img class="silhouette" src="un0.jpg">
+<img class="color-overlay" src="1.jpg"> <!-- YOUR COLOUR IMAGE -->
+</div>
+</div>
+
+<div class="section">
+  <h2>Stockwell Street Library Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: chatter, cars, footsteps</p>
+  <p>Smell: congestion from the cars and buses</p>
+  
+  <p>
+   This building is part of the University of Greenwich and opened in 2014 as a modern study and research space for students. Before the building was constructed, archaeological excavations revealed that the area had been used for centuries by local residents, tradespeople, and small industries. Finds such as medieval pottery, coins and household objects showed that the site once formed part of a busy historic neighbourhood in Greenwich. The library combines this historic location with contemporary architecture and serves as one of the university’s main learning and research facilities.
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+<!-- Reveal 2 -->
+<div class="reveal-section">
+<div class="image-wrapper">
+<img class="base-image" src="disc2.jpg">
+<img class="silhouette" src="un2.jpg">
+<img class="color-overlay" src="2.jpg"> <!-- DIFFERENT COLOUR -->
+</div>
+</div>
+
+<div class="section">
+  <h2>National Maritime Museum Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: chatter, cars, footsteps</p>
+  <p>Smell: congestion from the cars and buses, cigarette smoke</p>
+  
+  <p>
+    This building was originally built in the early 19th century as the Royal Hospital School, designed by architect John Webb. The school later moved to Suffolk, and in 1934 the building was converted into the National Maritime Museum, the world’s largest museum dedicated to Britain’s seafaring history. It houses collections about naval exploration, trade, and famous figures such as Horatio Nelson, making it an important cultural and historical landmark in Greenwich. 
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+  <!-- Reveal 3 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc3.jpg">
+  <img class="silhouette" src="un1.jpg">
+  <img class="color-overlay" src="3.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>Royal Naval College Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: chatter, distant traffic, footsteps</p>
+  <p>Smell: congestion from the cars and cigarette smoke</p>
+  
+  <p>
+  The grand complex was designed in the late 17th century by the famous architect Christopher Wren. Built between 1696 and 1712, they were originally constructed for the Royal Naval College, a home for retired sailors of the British Navy. Its symmetrical domes and long colonnades were designed to frame the view toward the River Thames and nearby landmarks like the Queen's House. After the naval college closed in 1998, the buildings were adapted for educational use and are now part of the University of Greenwich campus, making the site one of the most historically significant university settings in London. 
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+    <!-- Reveal 4 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc4.jpg">
+  <img class="silhouette" src="un3.jpg">
+  <img class="color-overlay" src="4.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>River Thames Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: waves crashing, boat horns, planes</p>
+  <p>Smell: muddy / eathy water</p>
+  
+  <p>
+    This view looks across the River Thames from Greenwich toward the area of Isle of Dogs. The River Thames has been central to London’s history for over 2,000 years, serving as a major route for trade, travel, and naval power since Roman times. During the 18th and 19th centuries the river around Greenwich was busy with ships transporting goods to and from the nearby docks of East London. Although large commercial shipping has moved further downstream, the Thames remains an important cultural and historic landmark.
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+   <!-- Reveal 5 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc5.jpg">
+  <img class="silhouette" src="un4.jpg">
+  <img class="color-overlay" src="5.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>The Trafalgar Tavern Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+    <p>Sound: pots and cutlary clinking</p>
+    <p>Smell: kitchen cooking</p>
+  
+  <p>
+     The pub is a historic riverside building, easily recognised by the line of flags displayed across its façade. Originally established in the 19th century, it was a popular meeting place for political events, celebrations and public gatherings. Positioned along the River Thames, the building reflects both the maritime history of the area and its social significance. It continues to function as a pub and event space, blending historical character with contemporary use. The visual presence of the flags adds a sense of identity and movement, making it a strong landmark within the surrounding environment.
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+   <!-- Reveal 6 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc6.jpg">
+  <img class="silhouette" src="un5.jpg">
+  <img class="color-overlay" src="6.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>St Alfege Church Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: trees swaying, planes, pushchair wheels</p>
+  <p>Smell: flowers and tree scents</p>
+  
+  <p>This has a place of worship existing on this site for over 1,000 years. It is dedicated to Alfege, the Archbishop of Canterbury, who was killed here in 1012 after being taken prisoner by Danish raiders. The church has been rebuilt several times over the centuries. A medieval version stood here until it collapsed during a storm in 1710. The current building was constructed shortly after, between 1712 and 1714, designed by architect Nicholas Hawksmoor, known for his distinctive and monumental style.  King Henry VIII was baptised here in 1491, and notable figures such as the composer Thomas Tallis are buried within the church. Over time, the church has remained an important part of Greenwich, reflecting both its historic past and its continued role within the community today.</p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+   <!-- Reveal 7 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc7.jpg">
+  <img class="silhouette" src="un6.jpg">
+  <img class="color-overlay" src="7.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>Anchor Iron Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: gravel, waves crashing against the rocks </p>
+  <p>Smell: muddy / earthy water</p>
+  
+  <p>
+    It is a public artwork by renowned British sculptor Wendy Taylor, created in 2004. It stands as a tribute to the site’s rich industrial heritage, once known as Anchor Iron Wharf. Before its transformation into a scenic riverside walkway, this area was a busy industrial hub. For many years it was home to C.A. Robinson & Co., a metal recycling and scrap yard that played a key role in the local economy. The sculpture was commissioned to commemorate the redevelopment of the wharf into a public space, ensuring that its history would not be forgotten. Incorporated into its design are informative plaques that tell the story of the site and its industrial past.
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+   <!-- Reveal 8 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc8.jpg">
+  <img class="silhouette" src="un7.jpg">
+  <img class="color-overlay" src="8.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>Enderby Wharf Development Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: birds chirping, work men drilling</p>
+  <p>Smell: dust, mens aftershave</p>
+  
+  <p>
+    The modern flats along the Thames Path in Greenwich are part of a wider riverside redevelopment that transformed what was once a heavily industrial landscape into a residential environment. This stretch of the River Thames was lined with warehouses, wharves, shipbuilding sites and metalworks that supported trade and industry for centuries, but by the late 20th century particularly from the 1970s onwards many of these operations declined, leaving behind derelict land. From the 1990s, regeneration initiatives began reshaping the area, replacing industrial sites with housing and public walkways to meet the growing demand for riverside living. The flats seen today, typically built between the early 2000s and mid-2010s, reflect contemporary architectural styles with glass balconies and open façades, yet they stand on ground deeply rooted in Greenwich’s industrial past, creating a layered contrast between historical function and modern urban life.
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+   <!-- Reveal 9 -->
+
+<div class="reveal-section">
+  <div class="image-wrapper">
+  <img class="base-image" src="disc9.jpg">
+  <img class="silhouette" src="un8.jpg">
+  <img class="color-overlay" src="9.jpg"> <!-- DIFFERENT COLOUR -->
+  </div>
+  </div>
+  
+  <div class="section">
+  <h2>Endery House Discovered</h2>
+  
+  <table width="700">
+  <tr>
+  <td>
+  
+  <p>Sound: chatter, runners footsteps</p>
+  <p>Smell: congestion from the cars and cigarette smoke</p>
+  
+  <p>
+    Is a historic riverside building that reflects the area’s strong maritime and industrial heritage along the River Thames. Originally constructed in the early 19th century, it became closely associated with the Enderby family, who were involved in the whaling industry and later played a significant role in early global telegraphy. In the mid 1800s, the site was used by the Glass, Elliot & Co. and subsequently the Telegraph Construction and Maintenance Company, where pioneering work was carried out on submarine telegraph cables, including those used for transatlantic communication. As industrial activity declined in the 20th century, the building fell into disrepair before being restored as part of the wider regeneration of the Greenwich riverside. Today, Enderby House stands as a preserved landmark, linking the area’s industrial and technological past with its contemporary redevelopment.
+  </p>
+  
+  </td>
+  </tr>
+  </table>
+  
+  </div>
+
+
+<script>
+
+const sections = document.querySelectorAll(".reveal-section");
+
+window.addEventListener("scroll", () => {
+
+sections.forEach(section => {
+
+const silhouette = section.querySelector(".silhouette");
+const overlay = section.querySelector(".color-overlay");
+
+const rect = section.getBoundingClientRect();
+const windowHeight = window.innerHeight;
+
+const progress = Math.min(
+Math.max((windowHeight - rect.top) / (rect.height + windowHeight), 0),
+1
+);
+
+/* Reveal image */
+silhouette.style.opacity = 1 - progress;
+
+/* Fade in colour image */
+const colorStart = 0.7;
+
+if(progress > colorStart){
+const colorProgress = (progress - colorStart) / (1 - colorStart);
+overlay.style.opacity = colorProgress;
+} else {
+overlay.style.opacity = 0;
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
